@@ -12,8 +12,8 @@ payment and invitation workflows.
 | ----------------- | -------------------------------------------- |
 | **Frontend Live** | https://planora-frontend-2kwh.vercel.app     |
 | **Backend Live**  | https://planora-backend.vercel.app           |
-| **Frontend Repo** | https://github.com/asad9340/planora-frontend |
-| **Backend Repo**  | https://github.com/asad9340/planora-backend  |
+| **Frontend Repo** | https://github.com/Beast9344/planora-frontend |
+| **Backend Repo**  | https://github.com/Beast9344/planora-backend  |
 
 ---
 
